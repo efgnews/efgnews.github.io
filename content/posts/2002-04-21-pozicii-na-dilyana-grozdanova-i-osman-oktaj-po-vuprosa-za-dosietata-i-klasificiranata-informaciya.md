@@ -1,7 +1,7 @@
 ---
 title: Позиции на Диляна Грозданова и Осман Октай по въпроса за досиетата и класифицираната информация
 date: 2002-04-21
-author: ["Иво Инджева"]
+author: ["Иво Инджев"]
 tags: ['Осман Октай', 'Диляна Грозданова', 'Държавна сигурност']
 cover:
   image: ./images/2002-04-21-pozicii-na-dilyana-grozdanova-i-osman-oktaj-po-vuprosa-za-dosietata-i-klasificiranata-informaciya/cover.jpeg
