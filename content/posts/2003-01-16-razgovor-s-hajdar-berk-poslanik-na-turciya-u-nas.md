@@ -1,9 +1,7 @@
 ---
 title: Разговор с Хайдар Берк, посланик на Турция у нас
 date: 2003-01-16
-author:
-  - Иво Инджев
-  - bTV
+author: ["Иво Инджева"]
 tags: ['Хайдар Берк', 'Ертугрул Ялчънбайър', 'Турция', 'Ирак', 'НАТО']
 cover:
   image: ./images/2003-01-16-razgovor-s-hajdar-berk-poslanik-na-turciya-u-nas/cover.jpeg
